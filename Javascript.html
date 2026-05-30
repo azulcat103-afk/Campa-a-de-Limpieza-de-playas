@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Página Interactiva con Inicio</title>
+  <style>
+    body {
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      margin: 0;
+      padding: 0;
+      background-color: #121212;
+      color: #fff;
+    }
+
+    .inicio {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      background: #099191;
+      text-align: center;
+      padding: 40px;
+    }
+
+    .inicio h1 {
+      font-size: 36px;
+      margin-bottom: 20px;
+    }
+
+    .btn-entrar {
+      background: linear-gradient(90deg, #ff0066, #ffcc00, #00ffcc);
+      border: none;
+      color: #fff;
+      padding: 15px 40px;
+      font-size: 22px;
+      font-weight: bold;
+      border-radius: 8px;
+      cursor: pointer;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .btn-entrar:hover {
+      transform: scale(1.1);
+      box-shadow: 0 0 20px rgba(255, 255, 255, 0.6);
+    }
+
+    .contenido {
+      display: none;
+      padding: 40px;
+      background-color: #1a1a1a;
+      min-height: 100vh;
+      text-align: left;
+    }
+
+    .contenido h2 {
+      color: #00ffcc;
+    }
+
+    .imagenes-contenido {
+      display: flex;
+      gap: 20px;
+      flex-wrap: wrap;
+      margin-top: 20px;
+    }
+
+    .imagenes-contenido img {
+      width: 250px;
+      height: 160px;
+      object-fit: cover;
+      border-radius: 10px;
+      border: 3px solid #fff;
+      transition: transform 0.3s ease;
+    }
+
+    .imagenes-contenido img:hover {
+      transform: scale(1.05);
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Pantalla de inicio -->
+  <div class="inicio" id="pantallaInicio">
+    <h1>Bienvenido/a a mi Proyecto de Playas</h1>
+    <p>Haz clic en el botón para comenzar</p>
+    <button class="btn-entrar" id="btnEntrar">Entrar</button>
+  </div>
+
+  <!-- Contenido que aparece al entrar -->
+  <div class="contenido" id="pantallaContenido">
+    <h2>Explora las Playas</h2>
+    <p>
+      La primera parte de nuestro plan seria promocionar nuestro mensaje, hacer pláticas de lo importantes que son los océanos para nosotros en escuelas, universidades, centros educativos, clubes, etc. Después de ello organizar grupos de recolectores de playa cada cierto tiempo, al menos una vez a la semana. En estos grupos se les enseñara a los miembros como separar la basura, ayudar a los animales heridos y aplicar buenos hábitos en las playas. Uno de nuestros objetivos a largo plazo es que podamos involucrar al gobierno a darnos apoyo en el seguimiento de dichas tareas junto con el servicio público y una forma de interactividad con el mar más atractiva. También, tratar de involucrarnos en la creación de nuevas leyes para multar a personas por dejar la basura o no recojerla. 
+Creemos firmemente que podemos lograr este proyecto con la cooperación de personas que realmente les interesa y les importa el medio ambiente. Lograremos todo esto por medio de donativos, cualquier persona es invitada si quiere ayudar. Cuidar al medio ambiento no es tarea de una persona sino de muchas. Por ello estamos buscando a más personas para unirse, si tú eres una persona que le importa la comunidad de Boca del Rio ¡CONTÁCTANOS!
+    </p>
+    <p>
+      Tapas de botellas, globos, cordones de pesca, envases plásticos, latas, hules y vidrio, son algunos de los desechos que amenazan diariamente la vida tanto de peces, mamíferos, reptiles, aves marinas como plancton y otros microorganismos costeros.
+El mayor componente de estos desechos es el plástico, que representa más de las tres cuartas partes de los residuos, especialmente macro plásticos que llegan al mar a raíz de fuentes terrestres como construcciones, artículos domésticos, turismo y envases.
+De acuerdo al informe sobre lagunas de conocimiento en la gestión de desechos marinos de United Nations Environmet Programme (UNEP), estos macro plásticos repercuten negativamente en especies migratorias, que se ven enredadas entre residuos o ingieren trozos de ellos.
+Sólo en el Océano Pacífico, la cantidad de residuos plásticos cubre un área que representa casi dos veces el tamaño de Estados Unidos, provenientes de embarcaciones, contaminación terrestre y partículas petroleras.
+    </p>
+
+    <!-- Galería de imágenes en el contenido -->
+    <div class="imagenes-contenido">
+      <img src="https://urbisveracruz.com.mx/imgs/post/images/20240703_182515.jpg" alt="Playa tropical">
+      <img src="https://oem.com.mx/diariodexalapa/img/13458020/1729599916/BASE_LANDSCAPE/1200/image.webp" alt="Playa con palmeras">
+      <img src="https://oem.com.mx/diariodexalapa/img/24399571/1750694196/BASE_LANDSCAPE/1200/image.webp" alt="Atardecer en la playa">
+      <img src="https://oem.com.mx/diariodelsur/img/25043351/1754083370/BASE_LANDSCAPE/1200/image.webp" alt="Playa con arena blanca">
+    </div>
+  </div>
+
+  <script>
+    const btnEntrar = document.getElementById("btnEntrar");
+    const pantallaInicio = document.getElementById("pantallaInicio");
+    const pantallaContenido = document.getElementById("pantallaContenido");
+
+    btnEntrar.addEventListener("click", () => {
+      pantallaInicio.style.display = "none";   // Oculta la pantalla de inicio
+      pantallaContenido.style.display = "block"; // Muestra la información y las imágenes
+    });
+  </script>
+
+</body>
+</html>
